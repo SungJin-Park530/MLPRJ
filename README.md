@@ -30,19 +30,14 @@ Streamlit 배포 정책상 12시간 동안 트래픽이 발생하지 않으면 �
 
 ### 시연 영상
 
-> [추가 필요] 서비스 접속, 센서 입력, 예측 결과, 평가 대시보드 흐름을 담은 동영상 링크 또는 GIF를 추가하세요.
+[![IoT Occupancy Prediction 시연 영상](docs/images/dl-thumbnail.png)](https://youtu.be/MS3Gb3q3yms)
 
-예시:
-
-```markdown
-[![IoT Occupancy Prediction 시연 영상](docs/images/demo-thumbnail.png)](VIDEO_OR_YOUTUBE_URL)
-```
 
 ### 서비스 화면
 
 | 재실 여부 예측 | 예측 평가 |
-| --- | --- |
-| 이미지 | 이미지 |
+| :---: | :---: |
+| ![](docs/images/dl-main.png) | ![](docs/images/dl-result.png) |
 
 ## 주요 기능
 
