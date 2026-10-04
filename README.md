@@ -26,6 +26,13 @@ Streamlit 배포 정책상 12시간 동안 트래픽이 발생하지 않으면 �
 - 여러 분류 모델을 비교하고 F1-Score 중심으로 모델을 선정
 - 학습된 모델을 실제 입력을 받는 웹 대시보드로 제공
 
+## 보고서
+
+| 모델 학습 및 성능 최적화 보고서 |
+| :---: |
+| [![](docs/images/ml-report.png)](https://drive.google.com/file/d/1yPk7ZXgzExdGwNyQSe_84FRcHoraJCpV/view?usp=sharing)|
+| [보고서.PDF](https://drive.google.com/file/d/1yPk7ZXgzExdGwNyQSe_84FRcHoraJCpV/view?usp=sharing) |
+
 ## 시연 영상 및 서비스 화면
 
 ### 시연 영상
