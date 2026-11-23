@@ -96,12 +96,6 @@ Streamlit 배포 정책상 12시간 동안 트래픽이 발생하지 않으면 �
 | Calibrated SVM | 0.9832 | 1.0 | 0.9165 | 0.9541 | 0.9701 |
 | K-Nearest Neighbors | 1.0 | 1.0 | 1.0 | 1.0 | 1.0 |
 
-### 평가 산출물
-
-| 예측 결과 | ROC |
-| --- | --- |
-| (혼동 행렬 이미지) | (ROC 커브) |
-
 ## 시스템 파이프라인 및 상호작용 흐름
 
 ### 시스템 아키텍처
@@ -138,15 +132,7 @@ sequenceDiagram
     User->>App: 데이터 인사이트 탭 선택
     App-->>User: 혼동 행렬, ROC Curve/AUC 표시
 ```
-
-## 연구 보고서 및 실험 문서
-
-| 모델 학습과 성능 개선 |
-| --- |
-| (이미지) |
-| [모델 학습 보고서](https://drive.google.com/file/d/1yPk7ZXgzExdGwNyQSe_84FRcHoraJCpV/view?usp=sharing) |
-
-### 모델 학습 파라미터
+## 모델 학습 파라미터
 ```powershell
 하이퍼파라미터: {
     'max_depth': None,
